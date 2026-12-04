@@ -1,0 +1,2507 @@
+{
+  "version": "260912-welcome-unit",
+  "sets": [
+    {
+      "setId": 14255,
+      "setName": "Welcome Unit 听力训练（一）",
+      "texts": [
+        {
+          "textNo": 1,
+          "questionId": 214274,
+          "sourceAudioPath": "prototype/assets/audio/welcome-unit/14255-Text01.mp3",
+          "audioPath": "prototype/assets/audio/welcome-unit/14255-Text01.mp3",
+          "whisperJsonPath": "",
+          "sourceCropStart": 0,
+          "sourceCropEnd": 10.423,
+          "alignmentScore": 1,
+          "translationGroups": [
+            {
+              "speaker": "W",
+              "text": "不好意思，我可以成为这个俱乐部的会员吗？"
+            },
+            {
+              "speaker": "M",
+              "text": "当然可以。不论年龄、性别或国籍，所有人都欢迎。"
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.245,
+              "end": 4.255,
+              "text": "Excuse me, can I become a member of the club?",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 4.255,
+              "end": 10.055,
+              "text": "Sure. Everyone is welcome, whatever your age, sex or nationality is.",
+              "speaker": "M",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            }
+          ],
+          "timingSource": "【测试】录音稿拆分"
+        },
+        {
+          "textNo": 2,
+          "questionId": 214275,
+          "sourceAudioPath": "prototype/assets/audio/welcome-unit/14255-Text02.mp3",
+          "audioPath": "prototype/assets/audio/welcome-unit/14255-Text02.mp3",
+          "whisperJsonPath": "",
+          "sourceCropStart": 0,
+          "sourceCropEnd": 17.032,
+          "alignmentScore": 1,
+          "translationGroups": [
+            {
+              "speaker": "M",
+              "text": "这是我的销售报告；你星期一要用到……"
+            },
+            {
+              "speaker": "W",
+              "text": "用于星期一的会议。 安迪，我知道了。 我已经把这件事记下来了。"
+            },
+            {
+              "speaker": "M",
+              "text": "那我忘了什么？ 我下周五休假回来，到时如果你需要什么……"
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.24,
+              "end": 4.595,
+              "text": "Here's my sales report; you're gonna need that for Monday's …",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 4.595,
+              "end": 6.205,
+              "text": "For Monday's meeting.",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 6.205,
+              "end": 7.835,
+              "text": "Andy, I got that.",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 7.835,
+              "end": 10.115,
+              "text": "I've already taken a written note of that.",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 10.115,
+              "end": 12.41,
+              "text": "So, what am I forgetting?",
+              "speaker": "M",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 12.41,
+              "end": 16.715,
+              "text": "I'll be back next Friday from vacation if you need anything …",
+              "speaker": "M",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            }
+          ],
+          "timingSource": "【测试】录音稿拆分"
+        },
+        {
+          "textNo": 3,
+          "questionId": 214276,
+          "sourceAudioPath": "prototype/assets/audio/welcome-unit/14255-Text03.mp3",
+          "audioPath": "prototype/assets/audio/welcome-unit/14255-Text03.mp3",
+          "whisperJsonPath": "",
+          "sourceCropStart": 0,
+          "sourceCropEnd": 15.621,
+          "alignmentScore": 1,
+          "translationGroups": [
+            {
+              "speaker": "W",
+              "text": "大学校园附近新开了一家餐馆。"
+            },
+            {
+              "speaker": "M",
+              "text": "你去过吗？"
+            },
+            {
+              "speaker": "W",
+              "text": "去过。价格还不错。 一大碗汤面6美元，一碗鸡肉炒面8美元。"
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.24,
+              "end": 3.94,
+              "text": "There is a new restaurant near the university campus.",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 3.94,
+              "end": 5.555,
+              "text": "Have you ever been there?",
+              "speaker": "M",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 5.555,
+              "end": 8.23,
+              "text": "Yes. The prices are not bad.",
+              "speaker": "W",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 8.23,
+              "end": 15.26,
+              "text": "A large bowl of noodle soup is $6, and a bowl of fried noodles with chicken costs $8.",
+              "speaker": "W",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            }
+          ],
+          "timingSource": "【测试】录音稿拆分"
+        },
+        {
+          "textNo": 4,
+          "questionId": 214277,
+          "sourceAudioPath": "prototype/assets/audio/welcome-unit/14255-Text04.mp3",
+          "audioPath": "prototype/assets/audio/welcome-unit/14255-Text04.mp3",
+          "whisperJsonPath": "",
+          "sourceCropStart": 0,
+          "sourceCropEnd": 17.189,
+          "alignmentScore": 1,
+          "translationGroups": [
+            {
+              "speaker": "W",
+              "text": "也许我可以在校园附近租一套小公寓——一套我自己住的单间。"
+            },
+            {
+              "speaker": "M",
+              "text": "一个人住一套公寓？"
+            },
+            {
+              "speaker": "W",
+              "text": "是啊！如果我一个人住，想弄得多乱都行，也不会因为我的脏乱打扰别人。"
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.24,
+              "end": 7.35,
+              "text": "Maybe I could just get a little flat near campus — a little one-room place by myself.",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 7.35,
+              "end": 9.215,
+              "text": "A flat alone?",
+              "speaker": "M",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 9.215,
+              "end": 16.86,
+              "text": "Yeah! If I live alone, I can be messy if I want to, and I won't annoy anyone else with my mess.",
+              "speaker": "W",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            }
+          ],
+          "timingSource": "【测试】录音稿拆分"
+        },
+        {
+          "textNo": 5,
+          "questionId": 214278,
+          "sourceAudioPath": "prototype/assets/audio/welcome-unit/14255-Text05.mp3",
+          "audioPath": "prototype/assets/audio/welcome-unit/14255-Text05.mp3",
+          "whisperJsonPath": "",
+          "sourceCropStart": 0,
+          "sourceCropEnd": 14.89,
+          "alignmentScore": 1,
+          "translationGroups": [
+            {
+              "speaker": "M",
+              "text": "不好意思。 我能问你几个问题吗？"
+            },
+            {
+              "speaker": "W",
+              "text": "可以，没问题。"
+            },
+            {
+              "speaker": "M",
+              "text": "嗯……你会买名牌服装吗？"
+            },
+            {
+              "speaker": "W",
+              "text": "嗯，会的。 其实这条牛仔裤就是。 我在纽约的一家商店买的。"
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.25,
+              "end": 1.565,
+              "text": "Excuse me.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 1.565,
+              "end": 3.85,
+              "text": "Can I ask you a few questions?",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 3.85,
+              "end": 4.76,
+              "text": "Yes. OK.",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 4.76,
+              "end": 8.79,
+              "text": "Erm … Do you ever buy designer clothes?",
+              "speaker": "M",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 8.79,
+              "end": 10.55,
+              "text": "Well, yes, I do.",
+              "speaker": "W",
+              "turnIndex": 3,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 10.55,
+              "end": 12.31,
+              "text": "These jeans, actually.",
+              "speaker": "W",
+              "turnIndex": 3,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 12.31,
+              "end": 14.59,
+              "text": "I got them in a store in New York.",
+              "speaker": "W",
+              "turnIndex": 3,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            }
+          ],
+          "timingSource": "【测试】录音稿拆分"
+        },
+        {
+          "textNo": 6,
+          "questionId": 214279,
+          "sourceAudioPath": "prototype/assets/audio/welcome-unit/14255-Text06.mp3",
+          "audioPath": "prototype/assets/audio/welcome-unit/14255-Text06.mp3",
+          "whisperJsonPath": "",
+          "sourceCropStart": 0,
+          "sourceCropEnd": 39.811,
+          "alignmentScore": 1,
+          "translationGroups": [
+            {
+              "speaker": "M",
+              "text": "⑥嗨，萨拉。 我忘记选课了。 我晚了一天。 你觉得我该怎么办？"
+            },
+            {
+              "speaker": "W",
+              "text": "真可怜，杰克！ 这事你已经没办法补救了。"
+            },
+            {
+              "speaker": "M",
+              "text": "你觉得现在去注册办公室会有用吗？"
+            },
+            {
+              "speaker": "W",
+              "text": "不会，他们也会这样告诉你的。"
+            },
+            {
+              "speaker": "M",
+              "text": "你选好课了吗？"
+            },
+            {
+              "speaker": "W",
+              "text": "当然，而且⑦我选这门课也很不容易。 这门课太受欢迎了。 而且它是为初学者设计的。 我将来想成为一名程序设计师。"
+            },
+            {
+              "speaker": "M",
+              "text": "你觉得还有哪些课没满？"
+            },
+            {
+              "speaker": "W",
+              "text": "也许现代史和化学课还有名额。"
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.215,
+              "end": 1.375,
+              "text": "⑥ Hey, Sarah.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 1.375,
+              "end": 4.005,
+              "text": "I forgot to register for the courses.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 4.005,
+              "end": 5.49,
+              "text": "I'm one day late.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 5.49,
+              "end": 7.505,
+              "text": "What do you think I should do?",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 7.505,
+              "end": 9.09,
+              "text": "Poor you, Jack!",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 9.09,
+              "end": 11.43,
+              "text": "You can't do anything about that.",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 11.43,
+              "end": 15.965,
+              "text": "Do you think going to the registration office will help now?",
+              "speaker": "M",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 15.965,
+              "end": 18.23,
+              "text": "No, they will tell you the same thing.",
+              "speaker": "W",
+              "turnIndex": 3,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 18.23,
+              "end": 20.005,
+              "text": "Did you register yet?",
+              "speaker": "M",
+              "turnIndex": 4,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 20.005,
+              "end": 25.22,
+              "text": "Of course, and ⑦ it wasn't easy for me to register for the course.",
+              "speaker": "W",
+              "turnIndex": 5,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 25.22,
+              "end": 27.015,
+              "text": "It's so popular.",
+              "speaker": "W",
+              "turnIndex": 5,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 27.015,
+              "end": 29.745,
+              "text": "And it is designed for beginners.",
+              "speaker": "W",
+              "turnIndex": 5,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 29.745,
+              "end": 33.255,
+              "text": "I want to be a program designer in the future.",
+              "speaker": "W",
+              "turnIndex": 5,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 33.255,
+              "end": 36.27,
+              "text": "What classes do you think are still open?",
+              "speaker": "M",
+              "turnIndex": 6,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 36.27,
+              "end": 39.485,
+              "text": "Maybe Modern History and Chemistry.",
+              "speaker": "W",
+              "turnIndex": 7,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            }
+          ],
+          "timingSource": "【测试】录音稿拆分"
+        },
+        {
+          "textNo": 7,
+          "questionId": 214280,
+          "sourceAudioPath": "prototype/assets/audio/welcome-unit/14255-Text07.mp3",
+          "audioPath": "prototype/assets/audio/welcome-unit/14255-Text07.mp3",
+          "whisperJsonPath": "",
+          "sourceCropStart": 0,
+          "sourceCropEnd": 33.567,
+          "alignmentScore": 1,
+          "translationGroups": [
+            {
+              "speaker": "M",
+              "text": "你好，我昨天买了这副耳机，但回家后发现这不是我想要的型号。 所以……"
+            },
+            {
+              "speaker": "W",
+              "text": "恐怕一旦拆封我就不能那样处理，而这副耳机已经拆封了。"
+            },
+            {
+              "speaker": "M",
+              "text": "嗯，我只是打开检查了一下，它仍然完好无损。"
+            },
+            {
+              "speaker": "W",
+              "text": "问题不在这儿。 耳机一经售出，我们从不退款。"
+            },
+            {
+              "speaker": "M",
+              "text": "我不是要求退款，⑨只是想换一个不同的型号。"
+            },
+            {
+              "speaker": "W",
+              "text": "⑨很抱歉。 我不能那样做。"
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.225,
+              "end": 8.515,
+              "text": "Hi, I bought this pair of earphones yesterday, but when I got home, I realised it's not the model I wanted.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 8.515,
+              "end": 9.505,
+              "text": "So …",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 9.505,
+              "end": 14.365,
+              "text": "I'm afraid I'm not allowed to do that once it's been opened, which this one has.",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 14.365,
+              "end": 19.97,
+              "text": "Well, I only opened it to check, and it's still in perfect condition.",
+              "speaker": "M",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 19.97,
+              "end": 21.755,
+              "text": "That's not the point.",
+              "speaker": "W",
+              "turnIndex": 3,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 21.755,
+              "end": 24.995,
+              "text": "We never give money back on earphone sales.",
+              "speaker": "W",
+              "turnIndex": 3,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 24.995,
+              "end": 29.82,
+              "text": "I'm not asking you to do that, ⑨ just to exchange a different model.",
+              "speaker": "M",
+              "turnIndex": 4,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 29.82,
+              "end": 31.055,
+              "text": "⑨ I'm sorry.",
+              "speaker": "W",
+              "turnIndex": 5,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 31.055,
+              "end": 33.21,
+              "text": "I'm not allowed to do that.",
+              "speaker": "W",
+              "turnIndex": 5,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            }
+          ],
+          "timingSource": "【测试】录音稿拆分"
+        },
+        {
+          "textNo": 8,
+          "questionId": 214281,
+          "sourceAudioPath": "prototype/assets/audio/welcome-unit/14255-Text08.mp3",
+          "audioPath": "prototype/assets/audio/welcome-unit/14255-Text08.mp3",
+          "whisperJsonPath": "",
+          "sourceCropStart": 0,
+          "sourceCropEnd": 50.103,
+          "alignmentScore": 1,
+          "translationGroups": [
+            {
+              "speaker": "W",
+              "text": "汤姆，你在看什么？"
+            },
+            {
+              "speaker": "M",
+              "text": "一些关于观星聚会的资料。"
+            },
+            {
+              "speaker": "W",
+              "text": "观星聚会？ 那是有很多电影明星参加的聚会之类的吗？"
+            },
+            {
+              "speaker": "M",
+              "text": "不是，辛迪。 ⑩在观星聚会上，大家聚在一起观察夜空。"
+            },
+            {
+              "speaker": "W",
+              "text": "一定要参加聚会才能观星吗？"
+            },
+            {
+              "speaker": "M",
+              "text": "嗯，⑪他们要去乡下。 那里离任何大城市或小城镇都很远。"
+            },
+            {
+              "speaker": "W",
+              "text": "我明白了……所以那里没有城市灯光。"
+            },
+            {
+              "speaker": "M",
+              "text": "没错。大家都说很有意思。 ⑪你想去吗？"
+            },
+            {
+              "speaker": "W",
+              "text": "好啊。什么时候？"
+            },
+            {
+              "speaker": "M",
+              "text": "⑪⑫星期五下午五点发车，所以大家必须四点半集合。 ⑫大约七点半到达那里。 午夜前后返回。"
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.23,
+              "end": 2.065,
+              "text": "Tom, what are you reading?",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 2.065,
+              "end": 5.36,
+              "text": "Some information about a star party.",
+              "speaker": "M",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 5.36,
+              "end": 6.965,
+              "text": "A star party?",
+              "speaker": "W",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 6.965,
+              "end": 10.96,
+              "text": "Is that a party with a lot of movie stars or something?",
+              "speaker": "W",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 10.96,
+              "end": 12.34,
+              "text": "No, Cindy.",
+              "speaker": "M",
+              "turnIndex": 3,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 12.34,
+              "end": 17.16,
+              "text": "⑩ At the star party, people get together to look at the night sky.",
+              "speaker": "M",
+              "turnIndex": 3,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 17.16,
+              "end": 20.09,
+              "text": "Do you need to go to a party to do that?",
+              "speaker": "W",
+              "turnIndex": 4,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 20.09,
+              "end": 22.985,
+              "text": "Well, ⑪ they're going to the countryside.",
+              "speaker": "M",
+              "turnIndex": 5,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 22.985,
+              "end": 26.68,
+              "text": "It's far from any big cities or small towns.",
+              "speaker": "M",
+              "turnIndex": 5,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 26.68,
+              "end": 30.43,
+              "text": "I see … so there are no city lights.",
+              "speaker": "W",
+              "turnIndex": 6,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 30.43,
+              "end": 33.92,
+              "text": "Exactly. People say it's a lot of fun.",
+              "speaker": "M",
+              "turnIndex": 7,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 33.92,
+              "end": 35.425,
+              "text": "⑪ Do you want to go?",
+              "speaker": "M",
+              "turnIndex": 7,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 35.425,
+              "end": 37.25,
+              "text": "OK. When?",
+              "speaker": "W",
+              "turnIndex": 8,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 37.25,
+              "end": 44.38,
+              "text": "⑪⑫ The bus leaves at five o'clock on Friday afternoon, so everyone must get together at 4:30.",
+              "speaker": "M",
+              "turnIndex": 9,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 44.38,
+              "end": 47.14,
+              "text": "⑫ It gets to the place around 7:30.",
+              "speaker": "M",
+              "turnIndex": 9,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 47.14,
+              "end": 49.83,
+              "text": "And it gets back around midnight.",
+              "speaker": "M",
+              "turnIndex": 9,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            }
+          ],
+          "timingSource": "【测试】录音稿拆分"
+        },
+        {
+          "textNo": 9,
+          "questionId": 214282,
+          "sourceAudioPath": "prototype/assets/audio/welcome-unit/14255-Text09.mp3",
+          "audioPath": "prototype/assets/audio/welcome-unit/14255-Text09.mp3",
+          "whisperJsonPath": "",
+          "sourceCropStart": 0,
+          "sourceCropEnd": 69.669,
+          "alignmentScore": 1,
+          "translationGroups": [
+            {
+              "speaker": "M",
+              "text": "嗨，苏珊！ 你怎么了？"
+            },
+            {
+              "speaker": "W",
+              "text": "我今天过得糟透了。 首先，我妈妈的车发动不了，幸好邻居送我去了学校，可⑬我还是迟到了。 史密斯老师很生气，因为这是我这个月第三次迟到了。 然后⑭我发现昨晚没完成英语作业。"
+            },
+            {
+              "speaker": "M",
+              "text": "哦，不会吧！ 后来怎么样了？"
+            },
+            {
+              "speaker": "W",
+              "text": "⑭今天放学后，我得因为作业的事去见史密斯老师。 我很担心。 我希望她能允许我晚点交。"
+            },
+            {
+              "speaker": "M",
+              "text": "嗯，史密斯老师人很好。 她可能会再给你一些时间。"
+            },
+            {
+              "speaker": "W",
+              "text": "我倒霉的一天还没结束呢。 ⑮体育课上我们在踢足球，我当时没留神。 球砸中了我的头！ 我摔倒在地。"
+            },
+            {
+              "speaker": "M",
+              "text": "你去校医务室了吗？"
+            },
+            {
+              "speaker": "W",
+              "text": "没有，我没受伤。 为什么今天倒霉的事全发生在我身上？ 我感觉一点希望都没有。"
+            },
+            {
+              "speaker": "M",
+              "text": "嗯，希望你今天接下来能顺利一些。 ⑯也许回家后你可以看看电视，放松一下。"
+            },
+            {
+              "speaker": "W",
+              "text": "希望如此。"
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.225,
+              "end": 1.475,
+              "text": "Hi, Susan!",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 1.475,
+              "end": 3.13,
+              "text": "What's the matter with you?",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 3.13,
+              "end": 5.645,
+              "text": "I'm having such a bad day.",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 5.645,
+              "end": 13.365,
+              "text": "First, my mum's car wouldn't start, luckily my neighbour helped send me to school but ⑬ I was late for school.",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 13.365,
+              "end": 18.125,
+              "text": "Miss Smith was angry because it was the third time this month.",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 18.125,
+              "end": 23.16,
+              "text": "Then ⑭ I realised that I hadn't finished my English homework last night.",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 23.16,
+              "end": 24.21,
+              "text": "Oh, no!",
+              "speaker": "M",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 24.21,
+              "end": 25.595,
+              "text": "What happened then?",
+              "speaker": "M",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 25.595,
+              "end": 30.185,
+              "text": "⑭ I have to see Miss Smith after school today about my homework.",
+              "speaker": "W",
+              "turnIndex": 3,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 30.185,
+              "end": 31.77,
+              "text": "I'm worried.",
+              "speaker": "W",
+              "turnIndex": 3,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 31.77,
+              "end": 34.69,
+              "text": "I hope she lets me turn it in late.",
+              "speaker": "W",
+              "turnIndex": 3,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 34.69,
+              "end": 37.48,
+              "text": "Well, Miss Smith is a nice teacher.",
+              "speaker": "M",
+              "turnIndex": 4,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 37.48,
+              "end": 39.87,
+              "text": "She will probably give you more time.",
+              "speaker": "M",
+              "turnIndex": 4,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 39.87,
+              "end": 42.79,
+              "text": "That isn't the end of my bad day yet.",
+              "speaker": "W",
+              "turnIndex": 5,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 42.79,
+              "end": 47.4,
+              "text": "⑮ In PE class, we were playing football, and I wasn't paying attention.",
+              "speaker": "W",
+              "turnIndex": 5,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 47.4,
+              "end": 49.475,
+              "text": "The ball hit me on the head!",
+              "speaker": "W",
+              "turnIndex": 5,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 49.475,
+              "end": 51.83,
+              "text": "And I fell down on the ground.",
+              "speaker": "W",
+              "turnIndex": 5,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 51.83,
+              "end": 53.995,
+              "text": "Did you go to the school nurse?",
+              "speaker": "M",
+              "turnIndex": 6,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 53.995,
+              "end": 55.745,
+              "text": "No, I wasn't hurt.",
+              "speaker": "W",
+              "turnIndex": 7,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 55.745,
+              "end": 58.78,
+              "text": "Why are only bad things happening to me today?",
+              "speaker": "W",
+              "turnIndex": 7,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 58.78,
+              "end": 60.405,
+              "text": "I feel hopeless.",
+              "speaker": "W",
+              "turnIndex": 7,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 60.405,
+              "end": 63.19,
+              "text": "Well, I hope that your day gets better.",
+              "speaker": "M",
+              "turnIndex": 8,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 63.19,
+              "end": 67.605,
+              "text": "⑯ Maybe when you get home, you can just watch television and relax.",
+              "speaker": "M",
+              "turnIndex": 8,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 67.605,
+              "end": 69.315,
+              "text": "I hope so.",
+              "speaker": "W",
+              "turnIndex": 9,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            }
+          ],
+          "timingSource": "【测试】录音稿拆分"
+        },
+        {
+          "textNo": 10,
+          "questionId": 214283,
+          "sourceAudioPath": "prototype/assets/audio/welcome-unit/14255-Text10.mp3",
+          "audioPath": "prototype/assets/audio/welcome-unit/14255-Text10.mp3",
+          "whisperJsonPath": "",
+          "sourceCropStart": 0,
+          "sourceCropEnd": 69.355,
+          "alignmentScore": 1,
+          "translationGroups": [
+            {
+              "speaker": "M",
+              "text": "嗨，我叫杰克。 我喜欢我的高中生活。 我是一名高一学生。 我想谈谈我的课程。 每周一，我上午有四节课，下午有两节课。 第一节是数学课。 我喜欢数学。 数学很简单。 ⑰我的数学班有23名学生，其中有几名来自不同国家的交换生。 ⑱化学有点枯燥，那个班有20名学生。 老师喜欢穿正装，看起来很精神。 我的英语班人数不多。 ⑲我们的英语老师朱迪总是讲得很精彩，我觉得说英语很有趣。 ⑳科学课的班级人数最多。 有20名男生和10名女生。 不过，科学很难。 每堂课我们都要测验。 下午第一节是物理课，我最喜欢这门课。 当天最后一节是音乐课，我们在课上很活跃。"
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.205,
+              "end": 2.485,
+              "text": "Hi, my name is Jack.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 2.485,
+              "end": 5.14,
+              "text": "I like my senior high school life.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 5.14,
+              "end": 7.115,
+              "text": "I'm a Grade 10 student.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 7.115,
+              "end": 9.71,
+              "text": "I'd like to talk about my courses.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 9.71,
+              "end": 15.555,
+              "text": "On Mondays, I have four classes in the morning and two classes in the afternoon.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 15.555,
+              "end": 17.84,
+              "text": "The first class is maths.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 17.84,
+              "end": 19.245,
+              "text": "I like maths.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 19.245,
+              "end": 20.36,
+              "text": "It's easy.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 20.36,
+              "end": 28.15,
+              "text": "⑰ There are twenty-three students in my maths class, including a few exchange students who come from different nations.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 28.15,
+              "end": 33.18,
+              "text": "⑱ Chemistry is a bit boring, and there are twenty students in that class.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 33.18,
+              "end": 37.515,
+              "text": "The teacher likes to wear formal clothes and he looks nice.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 37.515,
+              "end": 39.78,
+              "text": "My English class is small.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 39.78,
+              "end": 46.0,
+              "text": "⑲ Our English teacher Judy always gives great lectures and I think it's fun to speak English.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 46.0,
+              "end": 48.545,
+              "text": "⑳ Science is the biggest class.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 48.545,
+              "end": 52.825,
+              "text": "There are twenty male students and ten female students.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 52.825,
+              "end": 55.38,
+              "text": "Science is very hard, though.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 55.38,
+              "end": 57.895,
+              "text": "In each class, we have a test.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 57.895,
+              "end": 63.12,
+              "text": "The first class in the afternoon is physics and I like it best.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 63.12,
+              "end": 69.03,
+              "text": "The last class of the day is music, and we are active in that class.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            }
+          ],
+          "timingSource": "【测试】录音稿拆分"
+        }
+      ]
+    },
+    {
+      "setId": 14256,
+      "setName": "Welcome Unit 听力训练（二）",
+      "texts": [
+        {
+          "textNo": 1,
+          "questionId": 214284,
+          "sourceAudioPath": "prototype/assets/audio/welcome-unit/14256-Text01.mp3",
+          "audioPath": "prototype/assets/audio/welcome-unit/14256-Text01.mp3",
+          "whisperJsonPath": "",
+          "sourceCropStart": 0,
+          "sourceCropEnd": 11.572,
+          "alignmentScore": 1,
+          "translationGroups": [
+            {
+              "speaker": "M",
+              "text": "玛丽，要不要喝杯咖啡？ 你需要在沙发上休息一下。"
+            },
+            {
+              "speaker": "W",
+              "text": "哦，不了。 别管我。 我得专心写论文。"
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.24,
+              "end": 3.105,
+              "text": "Mary, would you like a cup of coffee?",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 3.105,
+              "end": 5.68,
+              "text": "You need to have a rest on the sofa.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 5.68,
+              "end": 6.73,
+              "text": "Oh, no.",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 6.73,
+              "end": 8.53,
+              "text": "Just leave me alone.",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 8.53,
+              "end": 11.23,
+              "text": "I need to concentrate on my paper.",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            }
+          ],
+          "timingSource": "【测试】录音稿拆分"
+        },
+        {
+          "textNo": 2,
+          "questionId": 214285,
+          "sourceAudioPath": "prototype/assets/audio/welcome-unit/14256-Text02.mp3",
+          "audioPath": "prototype/assets/audio/welcome-unit/14256-Text02.mp3",
+          "whisperJsonPath": "",
+          "sourceCropStart": 0,
+          "sourceCropEnd": 15.308,
+          "alignmentScore": 1,
+          "translationGroups": [
+            {
+              "speaker": "W",
+              "text": "嘿，你收到约翰逊先生发来的信息了吗？"
+            },
+            {
+              "speaker": "M",
+              "text": "没有，还没收到。 他说了什么？"
+            },
+            {
+              "speaker": "W",
+              "text": "他发了一封关于即将开展的项目的邮件。 我会把他的邮件转发给你。"
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.235,
+              "end": 4.78,
+              "text": "Hey, did you receive the information from Mr Johnson?",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 4.78,
+              "end": 6.92,
+              "text": "No, not yet.",
+              "speaker": "M",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 6.92,
+              "end": 8.555,
+              "text": "What did he say?",
+              "speaker": "M",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 8.555,
+              "end": 12.26,
+              "text": "He sent an email about the upcoming project.",
+              "speaker": "W",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 12.26,
+              "end": 14.97,
+              "text": "I'll forward his email to you.",
+              "speaker": "W",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            }
+          ],
+          "timingSource": "【测试】录音稿拆分"
+        },
+        {
+          "textNo": 3,
+          "questionId": 214286,
+          "sourceAudioPath": "prototype/assets/audio/welcome-unit/14256-Text03.mp3",
+          "audioPath": "prototype/assets/audio/welcome-unit/14256-Text03.mp3",
+          "whisperJsonPath": "",
+          "sourceCropStart": 0,
+          "sourceCropEnd": 15.621,
+          "alignmentScore": 1,
+          "translationGroups": [
+            {
+              "speaker": "M",
+              "text": "聚会还是定在11号吗？"
+            },
+            {
+              "speaker": "W",
+              "text": "那样我们准备的时间太少了。 而27号场地已经被订满了。 所以我最后决定把日期改到25号。"
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.23,
+              "end": 3.135,
+              "text": "Is the party still on the eleventh?",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 3.135,
+              "end": 6.7,
+              "text": "That gives us too little time to prepare for it.",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 6.7,
+              "end": 10.135,
+              "text": "And the place's booked up on the twenty-seventh.",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 10.135,
+              "end": 15.295,
+              "text": "So I decide to change it to the date of the twenty-fifth at last.",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            }
+          ],
+          "timingSource": "【测试】录音稿拆分"
+        },
+        {
+          "textNo": 4,
+          "questionId": 214287,
+          "sourceAudioPath": "prototype/assets/audio/welcome-unit/14256-Text04.mp3",
+          "audioPath": "prototype/assets/audio/welcome-unit/14256-Text04.mp3",
+          "whisperJsonPath": "",
+          "sourceCropStart": 0,
+          "sourceCropEnd": 15.282,
+          "alignmentScore": 1,
+          "translationGroups": [
+            {
+              "speaker": "M",
+              "text": "艾琳，你的努力工作确实给我留下了深刻印象。"
+            },
+            {
+              "speaker": "W",
+              "text": "我非常喜欢化学，所以对我来说，这根本不太像是在做功课。 只要有空，我就愿意把时间花在实验上。"
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.245,
+              "end": 4.9,
+              "text": "Irene, your hard work really left me with a deep impression.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 4.9,
+              "end": 10.425,
+              "text": "I'm into chemistry so much, so for me it's not very much like work.",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 10.425,
+              "end": 14.945,
+              "text": "Whenever there is free time, I'd like to spend it on my experiment.",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            }
+          ],
+          "timingSource": "【测试】录音稿拆分"
+        },
+        {
+          "textNo": 5,
+          "questionId": 214288,
+          "sourceAudioPath": "prototype/assets/audio/welcome-unit/14256-Text05.mp3",
+          "audioPath": "prototype/assets/audio/welcome-unit/14256-Text05.mp3",
+          "whisperJsonPath": "",
+          "sourceCropStart": 0,
+          "sourceCropEnd": 16.927,
+          "alignmentScore": 1,
+          "translationGroups": [
+            {
+              "speaker": "W",
+              "text": "这是我第一次现场看足球比赛，感觉和在电视上看完全不同。"
+            },
+            {
+              "speaker": "M",
+              "text": "是啊，比赛确实很精彩。 我们队赢得很漂亮。 四比一是个很棒的比分。"
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.245,
+              "end": 8.84,
+              "text": "This is the first football match I've ever watched live, and the experience is completely different from watching it on TV.",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 8.84,
+              "end": 11.49,
+              "text": "Yeah, the game was really exciting.",
+              "speaker": "M",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 11.49,
+              "end": 13.51,
+              "text": "Our team won really well.",
+              "speaker": "M",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 13.51,
+              "end": 16.575,
+              "text": "Four goals to one is a great result.",
+              "speaker": "M",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            }
+          ],
+          "timingSource": "【测试】录音稿拆分"
+        },
+        {
+          "textNo": 6,
+          "questionId": 214289,
+          "sourceAudioPath": "prototype/assets/audio/welcome-unit/14256-Text06.mp3",
+          "audioPath": "prototype/assets/audio/welcome-unit/14256-Text06.mp3",
+          "whisperJsonPath": "",
+          "sourceCropStart": 0,
+          "sourceCropEnd": 29.022,
+          "alignmentScore": 1,
+          "translationGroups": [
+            {
+              "speaker": "M",
+              "text": "嗨，玛丽！"
+            },
+            {
+              "speaker": "W",
+              "text": "你好，马克！"
+            },
+            {
+              "speaker": "M",
+              "text": "你脸色有点苍白。 怎么了？ 是在担心数学考试，还是下午的实验？"
+            },
+            {
+              "speaker": "W",
+              "text": "不是。⑥我只是有点担心明天的歌唱比赛。"
+            },
+            {
+              "speaker": "M",
+              "text": "⑦别担心。 你已经练习很长时间了。 我想前期的准备已经让你有信心了。 我相信你会表现得很棒。"
+            },
+            {
+              "speaker": "W",
+              "text": "谢谢你，马克！ 这正是我需要听到的。 我明天会全力以赴。"
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.22,
+              "end": 1.35,
+              "text": "Hi, Mary!",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 1.35,
+              "end": 2.815,
+              "text": "Hello, Mark!",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 2.815,
+              "end": 4.6,
+              "text": "You look a little pale.",
+              "speaker": "M",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 4.6,
+              "end": 5.605,
+              "text": "What's up?",
+              "speaker": "M",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 5.605,
+              "end": 9.76,
+              "text": "Worried about our maths exam or the experiment in the afternoon?",
+              "speaker": "M",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 9.76,
+              "end": 14.765,
+              "text": "No. ⑥ I'm just a little anxious about my singing competition tomorrow.",
+              "speaker": "W",
+              "turnIndex": 3,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 14.765,
+              "end": 15.9,
+              "text": "⑦ Don't worry.",
+              "speaker": "M",
+              "turnIndex": 4,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 15.9,
+              "end": 18.255,
+              "text": "You've been practising for a long time.",
+              "speaker": "M",
+              "turnIndex": 4,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 18.255,
+              "end": 21.715,
+              "text": "I think you've got confidence from earlier preparation.",
+              "speaker": "M",
+              "turnIndex": 4,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 21.715,
+              "end": 23.585,
+              "text": "I'm sure you'll do great.",
+              "speaker": "M",
+              "turnIndex": 4,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 23.585,
+              "end": 24.855,
+              "text": "Thanks, Mark!",
+              "speaker": "W",
+              "turnIndex": 5,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 24.855,
+              "end": 26.115,
+              "text": "I needed that.",
+              "speaker": "W",
+              "turnIndex": 5,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 26.115,
+              "end": 28.67,
+              "text": "I'll do my best tomorrow.",
+              "speaker": "W",
+              "turnIndex": 5,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            }
+          ],
+          "timingSource": "【测试】录音稿拆分"
+        },
+        {
+          "textNo": 7,
+          "questionId": 214290,
+          "sourceAudioPath": "prototype/assets/audio/welcome-unit/14256-Text07.mp3",
+          "audioPath": "prototype/assets/audio/welcome-unit/14256-Text07.mp3",
+          "whisperJsonPath": "",
+          "sourceCropStart": 0,
+          "sourceCropEnd": 33.855,
+          "alignmentScore": 1,
+          "translationGroups": [
+            {
+              "speaker": "M",
+              "text": "我们要去三塔主题公园。 我太兴奋了。"
+            },
+            {
+              "speaker": "W",
+              "text": "真的吗？我讨厌主题公园。 去年夏天我去过，那里的过山车太吓人了。"
+            },
+            {
+              "speaker": "M",
+              "text": "真的吗？我听说特别棒！"
+            },
+            {
+              "speaker": "W",
+              "text": "嗯，如果你想被吓得魂飞魄散，那确实不错。 我觉得 Ghost Ride 更好。"
+            },
+            {
+              "speaker": "M",
+              "text": "不，⑨我去年坐过那个，觉得特别烦。 食物糟透了。 那个游乐项目也很无聊。 我很期待去坐过山车。"
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.25,
+              "end": 3.1,
+              "text": "We're going to the Three Towers Theme Park.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 3.1,
+              "end": 5.065,
+              "text": "I'm so excited.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 5.065,
+              "end": 7.055,
+              "text": "Really? I hate theme parks.",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 7.055,
+              "end": 12.48,
+              "text": "I went last summer and the roller coaster was way too frightening.",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 12.48,
+              "end": 15.77,
+              "text": "Really? I heard it was fantastic!",
+              "speaker": "M",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 15.77,
+              "end": 19.39,
+              "text": "Well, it is, if you want to be frightened out of your mind.",
+              "speaker": "W",
+              "turnIndex": 3,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 19.39,
+              "end": 21.935,
+              "text": "I thought Ghost Ride was better.",
+              "speaker": "W",
+              "turnIndex": 3,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 21.935,
+              "end": 26.26,
+              "text": "No, ⑨ I went on that last year and I was totally annoyed.",
+              "speaker": "M",
+              "turnIndex": 4,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 26.26,
+              "end": 28.14,
+              "text": "The food was terrible.",
+              "speaker": "M",
+              "turnIndex": 4,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 28.14,
+              "end": 30.105,
+              "text": "And the ride was boring.",
+              "speaker": "M",
+              "turnIndex": 4,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 30.105,
+              "end": 33.545,
+              "text": "I'm looking forward to going on the roller coaster.",
+              "speaker": "M",
+              "turnIndex": 4,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            }
+          ],
+          "timingSource": "【测试】录音稿拆分"
+        },
+        {
+          "textNo": 8,
+          "questionId": 214291,
+          "sourceAudioPath": "prototype/assets/audio/welcome-unit/14256-Text08.mp3",
+          "audioPath": "prototype/assets/audio/welcome-unit/14256-Text08.mp3",
+          "whisperJsonPath": "",
+          "sourceCropStart": 0,
+          "sourceCropEnd": 60.813,
+          "alignmentScore": 1,
+          "translationGroups": [
+            {
+              "speaker": "W",
+              "text": "昨天的聚会很棒，对吧？"
+            },
+            {
+              "speaker": "M",
+              "text": "是的，我非常喜欢。 音乐很棒，食物也很美味。"
+            },
+            {
+              "speaker": "W",
+              "text": "参加聚会的人也很有趣。 伊恩把我介绍给劳拉·辛格。 你见到她了吗？"
+            },
+            {
+              "speaker": "M",
+              "text": "我想没有。 你能描述一下她吗？"
+            },
+            {
+              "speaker": "W",
+              "text": "她个子矮、身材苗条，一头乌黑的头发，眼睛是绿色的。 她昨天穿着一条蓝色连衣裙。"
+            },
+            {
+              "speaker": "M",
+              "text": "她性格怎么样？"
+            },
+            {
+              "speaker": "W",
+              "text": "她性格外向、乐于助人，而且很独立。 ⑩她的善良给我留下了深刻印象。 她去过新西兰和非洲。"
+            },
+            {
+              "speaker": "M",
+              "text": "真的吗？太厉害了。"
+            },
+            {
+              "speaker": "W",
+              "text": "还不止这些。 一月份，她赢得了全国写作比赛，⑪明年九月她将去哥伦比亚大学学习创意写作！"
+            },
+            {
+              "speaker": "M",
+              "text": "⑫我很想见见她。"
+            },
+            {
+              "speaker": "W",
+              "text": "嗯，我们打算明天去看电影。 何不和我们一起去？"
+            },
+            {
+              "speaker": "M",
+              "text": "好啊，那太好了！"
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.225,
+              "end": 3.19,
+              "text": "The party was great yesterday, wasn't it?",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 3.19,
+              "end": 5.46,
+              "text": "Yes, I really enjoyed it.",
+              "speaker": "M",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 5.46,
+              "end": 9.155,
+              "text": "The music was great and the food was excellent.",
+              "speaker": "M",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 9.155,
+              "end": 11.425,
+              "text": "The people were interesting too.",
+              "speaker": "W",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 11.425,
+              "end": 14.245,
+              "text": "Ian introduced me to Laura Singer.",
+              "speaker": "W",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 14.245,
+              "end": 15.445,
+              "text": "Did you meet her?",
+              "speaker": "W",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 15.445,
+              "end": 16.83,
+              "text": "I don't think so.",
+              "speaker": "M",
+              "turnIndex": 3,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 16.83,
+              "end": 18.89,
+              "text": "Can you give a description of her?",
+              "speaker": "M",
+              "turnIndex": 3,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 18.89,
+              "end": 23.88,
+              "text": "She's short and thin, with dark black hair and green eyes.",
+              "speaker": "W",
+              "turnIndex": 4,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 23.88,
+              "end": 26.56,
+              "text": "She was in a blue dress yesterday.",
+              "speaker": "W",
+              "turnIndex": 4,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 26.56,
+              "end": 28.345,
+              "text": "And what is she like?",
+              "speaker": "M",
+              "turnIndex": 5,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 28.345,
+              "end": 32.17,
+              "text": "She's outgoing, helpful and independent.",
+              "speaker": "W",
+              "turnIndex": 6,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 32.17,
+              "end": 34.9,
+              "text": "⑩ I was deeply impressed with her kindness.",
+              "speaker": "W",
+              "turnIndex": 6,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 34.9,
+              "end": 37.4,
+              "text": "She's been to New Zealand and Africa.",
+              "speaker": "W",
+              "turnIndex": 6,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 37.4,
+              "end": 39.99,
+              "text": "Really? That's so impressive.",
+              "speaker": "M",
+              "turnIndex": 7,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 39.99,
+              "end": 41.9,
+              "text": "And that's not all.",
+              "speaker": "W",
+              "turnIndex": 8,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 41.9,
+              "end": 51.64,
+              "text": "In January she won the National Writing Competition and ⑪ next September she is going to Columbia University to study Creative Writing!",
+              "speaker": "W",
+              "turnIndex": 8,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 51.64,
+              "end": 53.255,
+              "text": "⑫ I'd love to meet her.",
+              "speaker": "M",
+              "turnIndex": 9,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 53.255,
+              "end": 56.84,
+              "text": "Well, we're thinking of going to the cinema tomorrow.",
+              "speaker": "W",
+              "turnIndex": 10,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 56.84,
+              "end": 58.345,
+              "text": "Why not join us?",
+              "speaker": "W",
+              "turnIndex": 10,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 58.345,
+              "end": 60.485,
+              "text": "Sure, that'd be great!",
+              "speaker": "M",
+              "turnIndex": 11,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            }
+          ],
+          "timingSource": "【测试】录音稿拆分"
+        },
+        {
+          "textNo": 9,
+          "questionId": 214292,
+          "sourceAudioPath": "prototype/assets/audio/welcome-unit/14256-Text09.mp3",
+          "audioPath": "prototype/assets/audio/welcome-unit/14256-Text09.mp3",
+          "whisperJsonPath": "",
+          "sourceCropStart": 0,
+          "sourceCropEnd": 62.302,
+          "alignmentScore": 1,
+          "translationGroups": [
+            {
+              "speaker": "M",
+              "text": "请问，你是莉萨·埃文斯吗？ 史密斯先生说，⑭我做实验前应该先和你谈谈。"
+            },
+            {
+              "speaker": "W",
+              "text": "是的。第一次来实验室吗？"
+            },
+            {
+              "speaker": "M",
+              "text": "是的。我不太清楚自己应该做什么。"
+            },
+            {
+              "speaker": "W",
+              "text": "⑬⑮我来给你讲讲实验室的一些安全规则，这样你就知道在这里该如何规范操作了。 ⑮记住这些规则，确保你不会伤到自己或实验搭档。"
+            },
+            {
+              "speaker": "M",
+              "text": "好的，我需要知道些什么？"
+            },
+            {
+              "speaker": "W",
+              "text": "首先，不许嬉闹，也不许跑动、打架或玩游戏。 而且在实验室里要穿合适的衣服。 这意味着⑯你必须全程穿着实验服。 你还必须戴手套，也需要佩戴护目镜。"
+            },
+            {
+              "speaker": "M",
+              "text": "但如果我得跑去卫生间之类的地方怎么办？"
+            },
+            {
+              "speaker": "W",
+              "text": "出现这种情况时，你需要脱下所有防护服，把它们放进那边的清洗篮里……"
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.24,
+              "end": 4.12,
+              "text": "Excuse me, but is your name Lisa Evans?",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 4.12,
+              "end": 9.16,
+              "text": "Mr Smith said that ⑭ I should speak with you before I carry out an experiment.",
+              "speaker": "M",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 9.16,
+              "end": 11.79,
+              "text": "Yes. First time in the lab?",
+              "speaker": "W",
+              "turnIndex": 1,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 11.79,
+              "end": 15.51,
+              "text": "Yeah. I'm not really sure what I'm supposed to do.",
+              "speaker": "M",
+              "turnIndex": 2,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 15.51,
+              "end": 23.44,
+              "text": "⑬⑮ Let me go over some of the safety rules in the lab so that you know how to act properly while you're here.",
+              "speaker": "W",
+              "turnIndex": 3,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 23.44,
+              "end": 29.64,
+              "text": "⑮ Remember these to make sure that you don't do any harm to yourself or your lab partner.",
+              "speaker": "W",
+              "turnIndex": 3,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 29.64,
+              "end": 32.395,
+              "text": "OK, what do I need to know?",
+              "speaker": "M",
+              "turnIndex": 4,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 32.395,
+              "end": 37.59,
+              "text": "First of all, you will not joke around, nor will you run, fight, or play games.",
+              "speaker": "W",
+              "turnIndex": 5,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 37.59,
+              "end": 41.905,
+              "text": "And you need to wear proper clothes in the lab.",
+              "speaker": "W",
+              "turnIndex": 5,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 41.905,
+              "end": 46.1,
+              "text": "This means ⑯ you must wear a lab coat the whole time.",
+              "speaker": "W",
+              "turnIndex": 5,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 46.1,
+              "end": 50.76,
+              "text": "You must also wear gloves, and you also need to wear safety glasses.",
+              "speaker": "W",
+              "turnIndex": 5,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 50.76,
+              "end": 54.42,
+              "text": "But what if I have to run to the bathroom or something?",
+              "speaker": "M",
+              "turnIndex": 6,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 54.42,
+              "end": 61.97,
+              "text": "When that happens, you need to take off all of your protective clothing and put it into the cleaning basket over there …",
+              "speaker": "W",
+              "turnIndex": 7,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            }
+          ],
+          "timingSource": "【测试】录音稿拆分"
+        },
+        {
+          "textNo": 10,
+          "questionId": 214293,
+          "sourceAudioPath": "prototype/assets/audio/welcome-unit/14256-Text10.mp3",
+          "audioPath": "prototype/assets/audio/welcome-unit/14256-Text10.mp3",
+          "whisperJsonPath": "",
+          "sourceCropStart": 0,
+          "sourceCropEnd": 84.663,
+          "alignmentScore": 1,
+          "translationGroups": [
+            {
+              "speaker": "W",
+              "text": "大家好！ 我想谈谈我上高中的第一天。 ⑰今天是我开启高中生活的日子，所以我今早很早就醒了。 无数想法涌入我的脑海。 我能融入吗？ 和新同学说话时我会不会觉得尴尬？ 老师们会好吗？ 早上7点，我穿上外套，对着镜子微笑，希望今天会是美好的一天。 书包压得我很沉，但我仍挺直腰板，自信地站着。 ⑱⑲早上8点，我在一张张欢迎的笑脸中到达学校礼堂。之后我们参观了学校，校园里有很多地方值得探索。 我只希望需要的时候自己还能全都记得。 接着我们前往教室与同学见面。 同学们都很友好，我很喜欢他们。 下午，我们进一步了解了老师，他们既友善又乐于助人。 ⑲下午5点，当我知道这一天结束时，不知为何，我已经不再紧张了。 ⑳高中生活可能看起来令人害怕，但它其实和小学或初中生活差不多。 我现在喜欢上高中了。 这是最棒的事。"
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.235,
+              "end": 1.875,
+              "text": "Hello, everyone!",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 1.875,
+              "end": 5.505,
+              "text": "I'll talk about my first day of senior high school.",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 5.505,
+              "end": 12.92,
+              "text": "⑰ I woke up early this morning, as today was the day when I would begin my journey of senior high school.",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 12.92,
+              "end": 16.425,
+              "text": "Thousands of thoughts rushed through my mind.",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 16.425,
+              "end": 17.95,
+              "text": "Will I fit in?",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 17.95,
+              "end": 21.395,
+              "text": "Will I feel awkward when I talk to new classmates?",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 21.395,
+              "end": 23.59,
+              "text": "Will I have nice teachers?",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 23.59,
+              "end": 30.585,
+              "text": "At 7 a.m. I put on my coat and smiled in front of the mirror hoping for a good day.",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 30.585,
+              "end": 35.455,
+              "text": "My bag weighed me down, but I stood up tall and proud.",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 35.455,
+              "end": 47.12,
+              "text": "⑱⑲ I arrived at the school hall with welcoming smiles at 8 a.m. Then we had a tour of the school and there's a lot to explore at school.",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 47.12,
+              "end": 51.185,
+              "text": "I just hoped I could remember it all when I needed to.",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 51.185,
+              "end": 55.595,
+              "text": "Then we headed for our classroom to meet our classmates.",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 55.595,
+              "end": 59.6,
+              "text": "I was happy with my classmates as they were all nice.",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 59.6,
+              "end": 66.4,
+              "text": "In the afternoon we got to know our teachers a bit more and they were friendly and helpful.",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 66.4,
+              "end": 73.84,
+              "text": "⑲ At 5 p.m. when I knew the day was over, I didn't know why I wasn't nervous any more.",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 73.84,
+              "end": 80.315,
+              "text": "⑳ High school may seem frightening but it's just like primary school or junior high school.",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 80.315,
+              "end": 82.28,
+              "text": "I love high school now.",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            },
+            {
+              "start": 82.28,
+              "end": 84.325,
+              "text": "It's the best thing of all.",
+              "speaker": "W",
+              "turnIndex": 0,
+              "words": [],
+              "source": "【测试】录音稿拆分"
+            }
+          ],
+          "timingSource": "【测试】录音稿拆分"
+        }
+      ]
+    }
+  ]
+}

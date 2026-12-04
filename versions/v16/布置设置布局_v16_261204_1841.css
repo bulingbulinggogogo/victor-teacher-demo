@@ -1,0 +1,23 @@
+/* v3：按用户指定顺序重排现有控件。 */
+#dictationPublishPage .publish-settings-right{min-width:0}
+#dictationPublishPage .publish-settings-left .publish-rule-row{min-height:43px}
+#dictationPublishPage .publish-settings-right .publish-time-rule-row{min-height:43px}
+#dictationPublishPage.publish-deadline-only .publish-mode-section{display:block}
+#dictationPublishPage.publish-deadline-only .publish-settings-left,
+#dictationPublishPage.publish-deadline-only .publish-plan-row,
+#dictationPublishPage.publish-deadline-only .publish-settings-start{display:none}
+#dictationPublishPage.publish-deadline-only .publish-rule-list{grid-template-columns:minmax(0,1fr)}
+
+#dictationPublishPage .publish-plan-row{flex-wrap:wrap;gap:10px 14px;padding-block:10px!important}
+#dictationPublishPage .publish-plan-row output{font-weight:700;color:#172b49}
+#dictationPublishPage .publish-auto-label{margin-left:8px;font-size:12px;color:#8995a7}
+#dictationPublishPage .publish-plan-hint,#dictationPublishPage .publish-plan-error{flex-basis:100%;margin:0 0 0 82px;font-size:12px;line-height:1.5}
+#dictationPublishPage .publish-plan-hint{color:#7a879a}
+#dictationPublishPage .publish-plan-error{color:#b42318}
+#dictationPublishPage .publish-plan-row [hidden]{display:none!important}
+
+#dictationPublishPage .publish-plan-help{margin-left:auto}
+#dictationPublishPage .publish-plan-help .publish-rule-help-popover{width:360px;max-width:min(420px,calc(100vw - 130px))}
+
+#dictationPublishPage .publish-datetime-fields.active{grid-template-columns:minmax(0,1fr)}
+#dictationPublishPage .publish-datetime-fields input[type="datetime-local"]{width:100%;min-width:240px;font:inherit;font-weight:600;color:#1e3550}
