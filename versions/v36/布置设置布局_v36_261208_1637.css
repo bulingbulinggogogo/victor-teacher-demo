@@ -1,0 +1,114 @@
+/* v3：按用户指定顺序重排现有控件。 */
+#dictationPublishPage .publish-settings-right{min-width:0}
+#dictationPublishPage .publish-settings-left .publish-rule-row{min-height:43px}
+#dictationPublishPage .publish-settings-right .publish-time-rule-row{min-height:43px}
+#dictationPublishPage.publish-deadline-only .publish-mode-section,
+#dictationPublishPage.publish-deadline-only #publishTargetSection{display:block}
+
+#dictationPublishPage .publish-plan-row{flex-wrap:wrap;gap:10px 14px;padding-block:10px!important}
+#dictationPublishPage .publish-plan-row output{font-weight:700;color:#172b49}
+#dictationPublishPage .publish-auto-label{margin-left:8px;font-size:12px;color:#8995a7}
+#dictationPublishPage .publish-plan-hint,#dictationPublishPage .publish-plan-error{flex-basis:100%;margin:0 0 0 82px;font-size:12px;line-height:1.5}
+#dictationPublishPage .publish-plan-hint{color:#7a879a}
+#dictationPublishPage .publish-plan-error{color:#b42318}
+#dictationPublishPage .publish-plan-row [hidden]{display:none!important}
+
+#dictationPublishPage .publish-plan-help{margin-left:auto}
+#dictationPublishPage .publish-plan-help .publish-rule-help-popover{width:360px;max-width:min(420px,calc(100vw - 130px))}
+
+#dictationPublishPage .publish-datetime-fields.active{grid-template-columns:minmax(0,1fr)}
+#dictationPublishPage .publish-datetime-fields input[type="datetime-local"]{width:100%;min-width:240px;font:inherit;font-weight:600;color:#1e3550}
+
+/* 已开始任务完整展示，只锁定不能修改的内容。 */
+#dictationPublishPage.publish-deadline-only .publish-settings-left label,
+#dictationPublishPage.publish-deadline-only .publish-settings-start label,
+#dictationPublishPage.publish-deadline-only .publish-plan-row>label{color:#8b98aa;cursor:not-allowed}
+#dictationPublishPage .is-locked input:disabled{cursor:not-allowed;background-color:#edf1f6;color:#8b98aa}
+#dictationPublishPage #publishTargetSection.is-locked .publish-target-layout{opacity:.66}
+#dictationPublishPage #publishTargetSection.is-locked button,
+#dictationPublishPage #publishTargetSection.is-locked label,
+#dictationPublishPage #publishTargetSection.is-locked [role="checkbox"]{cursor:not-allowed}
+#dictationPublishPage .publish-plan-help .publish-rule-help-popover{width:380px;text-align:left;line-height:1.65}
+#dictationPublishPage .publish-plan-help .publish-rule-help-popover>span{display:block;margin-top:9px}
+#dictationPublishPage .publish-plan-help .publish-rule-help-popover>span:first-child{margin-top:0}
+
+/* v18：计划汇总与悬浮表格；范围和日期完全复用实际计划。 */
+#dictationPublishPage [hidden]{display:none!important}
+#dictationPublishPage .publish-plan-summary{font-size:13px;white-space:nowrap;color:#415572}
+#dictationPublishPage .publish-plan-summary b{font-weight:600;color:#172b49}
+#dictationPublishPage .publish-plan-preview{margin-left:0;flex:none}
+#dictationPublishPage .publish-plan-preview>.publish-rule-help-popover{width:540px;max-width:min(540px,calc(100vw - 120px));text-align:left;padding:16px;line-height:1.55;z-index:80;white-space:normal}
+#dictationPublishPage .publish-plan-preview-scroll{display:block;max-height:280px;overflow:auto;margin-top:10px}
+#dictationPublishPage .publish-plan-preview table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:12px;color:#334863}
+#dictationPublishPage .publish-plan-preview th,#dictationPublishPage .publish-plan-preview td{padding:9px 10px;border:1px solid #dce5f1;text-align:left;white-space:normal;word-break:break-word;line-height:1.5}
+#dictationPublishPage .publish-plan-preview th{background:#edf4ff;font-weight:600;color:#23456b}
+#dictationPublishPage .publish-plan-preview th:nth-child(1){width:43%}
+#dictationPublishPage .publish-plan-preview th:nth-child(2){width:30%}
+#dictationPublishPage .publish-plan-preview th:nth-child(3){width:27%}
+#dictationPublishPage .publish-unlock-note{flex-basis:100%;margin-left:80px;font-size:12px;color:#8190a6;line-height:1.5}
+#dictationPublishPage .publish-plan-help{margin-left:0}
+#dictationPublishPage .publish-plan-preview>.publish-rule-help-popover{pointer-events:auto}
+
+#dictationPublishPage .publish-plan-preview table{min-width:0;max-width:100%}
+#dictationPublishPage .publish-plan-preview th,#dictationPublishPage .publish-plan-preview td{min-width:0}
+
+#dictationPublishPage .publish-plan-row{gap:8px 10px}
+#dictationPublishPage .publish-plan-preview:focus-within>.publish-rule-help-popover,#dictationPublishPage .publish-plan-preview:hover>.publish-rule-help-popover{opacity:1;visibility:visible;transform:translateY(0)}
+
+#dictationPublishPage .publish-plan-preview>.publish-rule-help-popover{position:fixed;right:auto;bottom:auto;transform:none;max-height:calc(100vh - 24px);box-sizing:border-box}
+#dictationPublishPage .publish-plan-preview-scroll{max-height:min(280px,calc(100vh - 110px))}
+
+/* v19：只新增名称编辑与预览分页，不覆盖普通试题篮按钮。 */
+/* v20：与参考一致的左铅笔、浅边框、白底圆角名称框。 */
+#dictationPublishPage .publish-task-name,
+#dictationPublishPage .publish-set-name,
+#dictationPublishPage .publish-name-editor{box-sizing:border-box;border:1px solid #bacce4;border-radius:8px;background-color:#fff;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%237b8ba4' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m15 5 4 4M4 20l4-1 12-12a2.8 2.8 0 0 0-4-4L4 15l-1 5h6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:10px center;background-size:18px 18px;padding:7px 11px 7px 36px;color:#172b49;font:inherit;line-height:1.5;transition:border-color .15s,box-shadow .15s;cursor:text}
+#dictationPublishPage .publish-task-name{display:block;width:min(720px,100%);min-height:40px;font-size:18px;font-weight:700;text-align:left;word-break:break-word}
+#dictationPublishPage .publish-task-name::after{content:none}
+#dictationPublishPage .publish-set-name{display:block;width:100%;min-height:34px;text-align:left;word-break:break-word}
+#dictationPublishPage .publish-name-editor{width:100%;min-width:0;min-height:34px;outline:none}
+#dictationPublishPage .publish-practice-summary .publish-name-editor{width:min(720px,100%);min-height:40px;font-size:18px;font-weight:700}
+#dictationPublishPage .publish-task-name:not(:disabled):hover,
+#dictationPublishPage .publish-set-name:not(:disabled):hover{border-color:#8eadd6}
+#dictationPublishPage .publish-task-name:focus-visible,
+#dictationPublishPage .publish-set-name:focus-visible,
+#dictationPublishPage .publish-name-editor:focus{border-color:#4385e5;box-shadow:0 0 0 2px #e4efff;outline:none}
+#dictationPublishPage .publish-task-name:disabled,
+#dictationPublishPage .publish-set-name:disabled{background-color:#f2f5f9;border-color:#d8e1ec;color:#8695a9;cursor:default}
+#dictationPublishPage .publish-preview-pager{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin-top:12px;font-size:12px;color:#64758d}
+#dictationPublishPage .publish-preview-pager button{padding:4px 9px;border:1px solid #d4e0f0;border-radius:4px;background:#fff;color:#1268f3;font:inherit;cursor:pointer}
+#dictationPublishPage .publish-preview-pager button:disabled{color:#a9b4c4;border-color:#e4eaf1;cursor:default}
+#dictationPublishPage .publish-plan-preview-scroll{max-height:min(420px,calc(100vh - 170px))}
+
+/* v23：题量说明集中到作答计划预览表格上方。 */
+#dictationPublishPage .publish-plan-preview-note{display:block;margin-top:10px;color:#526680;font-size:13px;font-weight:500;line-height:1.7}
+#dictationPublishPage .publish-plan-preview-note>span{display:block;margin-top:8px}
+#dictationPublishPage .publish-plan-preview-note>span:first-child{margin-top:0}
+#dictationPublishPage .publish-plan-preview>.publish-rule-help-popover{overflow:auto}
+
+/* v25: read-only assignment names and two independent book cards. */
+#dictationPublishPage #publishPracticeName{display:block;min-width:0;max-width:100%;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;cursor:default;font-weight:700}
+#dictationPublishPage #publishPracticeName::before{display:none}
+#dictationPublishPage .publish-plan-preview-note{margin-top:0}
+#booksPage .school-book-card+.school-book-card{margin-top:20px}
+#app[data-active-product="686"] .book-set-unit{width:150px}
+#app[data-active-product="686"] .book-catalog-report-table-card td:nth-child(3){white-space:normal;line-height:1.5}
+#app[data-active-product="686"] .book-workbench-identity-copy h2{white-space:normal}
+/* Save success dialog follows the supplied icon, heading and two-action layout. */
+#paperSavedDialog .paper-saved-panel{display:block;box-sizing:border-box;width:min(536px,calc(100vw - 40px));padding:30px 34px 32px;border:1px solid #dce4ef;border-radius:12px;background:#fff;box-shadow:0 24px 60px rgba(18,35,60,.24)}
+#paperSavedDialog .paper-saved-heading{display:flex;align-items:center;gap:20px;min-width:0}
+#paperSavedDialog .paper-saved-success{display:grid;place-items:center;flex:0 0 60px;width:60px;height:60px;border-radius:50%;background:#e5f8ed;color:#2cbe68}
+#paperSavedDialog .paper-saved-success svg{width:38px;height:38px}
+#paperSavedDialog h3{margin:0;min-width:0;font-size:28px;font-weight:700;line-height:1.4;color:#17263d;white-space:normal;word-break:normal;overflow-wrap:break-word;text-align:left}
+#paperSavedDialog footer{display:flex;align-items:center;justify-content:center;gap:26px;flex-wrap:nowrap;margin-top:42px}
+#paperSavedDialog footer button{box-sizing:border-box;margin:0;flex:0 1 214px;min-width:0;height:52px;padding:0 20px;border-radius:12px;font-size:21px;line-height:1.3;white-space:nowrap}
+#paperSavedDialog #paperSavedLater{border:1px solid #dce4ef;background:#fff;color:#17263d;font-weight:500}
+#paperSavedDialog #paperSavedNow{border:1px solid #1265ff;background:#1265ff;color:#fff;font-weight:700}
+@media(max-width:540px){#paperSavedDialog .paper-saved-panel{padding:26px 22px}#paperSavedDialog .paper-saved-heading{gap:16px}#paperSavedDialog h3{font-size:25px}#paperSavedDialog footer{gap:16px;margin-top:32px}#paperSavedDialog footer button{height:46px;font-size:16px;padding:0 10px}}
+
+/* Inline timing errors belong to the first line of their own time setting. */
+#dictationPublishPage .publish-time-heading{--publish-time-option-size:15px;display:flex;align-items:center;gap:14px 22px;flex:0 0 100%;width:100%;min-width:0;font-size:var(--publish-time-option-size)}
+#dictationPublishPage .publish-time-heading>strong{flex:none}
+#dictationPublishPage .publish-time-heading>label{flex:none;font-size:var(--publish-time-option-size)}
+#dictationPublishPage .publish-time-error{flex:1 1 0;min-width:0;margin-left:auto;font-size:calc(var(--publish-time-option-size) * .8);font-weight:400;line-height:1.4;color:#b42318;white-space:normal;overflow-wrap:anywhere;text-align:left}
+#dictationPublishPage .publish-time-heading .publish-time-error[hidden]{display:none!important}
